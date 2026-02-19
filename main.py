@@ -9,7 +9,7 @@ CORS(app)  # Allow frontend to connect
 # Initialize NVIDIA client
 client = OpenAI(
     base_url="https://integrate.api.nvidia.com/v1",
-    api_key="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"  # Replace with your actual API key
+    api_key="****************************************************************"  # Replace with your actual API key
 )
 
 # Serve the HTML file at root
